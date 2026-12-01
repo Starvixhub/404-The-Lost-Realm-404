@@ -579,3 +579,140 @@ h1 {
         font-size: 9px;
     }
 }
+
+
+
+/* =========================
+   STARVIXDEV SIGNATURE
+========================= */
+
+.sky {
+    min-height: 100vh;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.content {
+    flex: 1;
+    min-height: calc(100vh - 110px);
+    height: auto;
+}
+
+.hint {
+    bottom: 105px;
+}
+
+.castle {
+    bottom: 65px;
+}
+
+.fog {
+    bottom: 45px;
+}
+
+/* FOOTER */
+
+.realm-footer {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    padding: 18px 15px 16px;
+    text-align: center;
+    background: rgba(5, 5, 17, 0.72);
+    backdrop-filter: blur(8px);
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.realm-footer-line {
+    width: 65px;
+    height: 1px;
+    margin: 0 auto 13px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--gold),
+        transparent
+    );
+}
+
+.realm-footer-credit {
+    color: rgba(245, 215, 122, 0.55);
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-bottom: 6px;
+}
+
+.realm-footer-name {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.realm-footer-name:hover {
+    color: #fff9dc;
+    text-shadow: 0 0 12px rgba(245, 215, 122, .6);
+}
+
+.realm-footer-brands {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    margin-top: 12px;
+    font-family: Arial, sans-serif;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.realm-footer-brands a {
+    color: #a99bd0;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.realm-footer-brands a:hover {
+    color: var(--gold);
+}
+
+.realm-footer-brands span {
+    color: var(--gold);
+    font-size: 9px;
+}
+
+.realm-footer-copy {
+    margin-top: 10px;
+    color: rgba(201, 196, 221, .4);
+    font-family: Arial, sans-serif;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+}
+
+@media (max-width: 600px) {
+    .content {
+        min-height: calc(100svh - 120px);
+        padding-bottom: 90px;
+    }
+
+    .hint {
+        bottom: 125px;
+        font-size: 8px;
+    }
+
+    .castle {
+        bottom: 90px;
+    }
+
+    .fog {
+        bottom: 75px;
+    }
+
+    .realm-footer {
+        padding: 15px 10px;
+    }
+}
