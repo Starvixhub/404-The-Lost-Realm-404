@@ -8,37 +8,23 @@ A fantasy-themed 404 error page featuring an immersive lost-realm atmosphere, an
 
 **The Lost Realm** transforms a standard "Page Not Found" screen into a cinematic fantasy experience, combining custom CSS animations, atmospheric visuals, and JavaScript-powered interactions.
 
-## ✨ Features
+## Features
 
-Fantasy-inspired design with an atmospheric night sky
-
-Animated starfield with continuous movement
-
-Glowing moon with custom CSS details and lighting effects
-
-Floating magical particles with animated movement
-
-Custom CSS castle silhouette
-
-Animated fog with smooth horizontal movement
-
-Gradient-based 404 typography with glowing animation
-
-Interactive cursor with animated particle trails
-
-Portal button with hover transitions and glowing effects
-
-Cinematic atmosphere with layered visual effects
-
-Responsive layout for desktop and mobile screens
-
-Custom HTML and CSS visual elements
-
-JavaScript-powered interactions and navigation
-
-Ready for GitHub Pages deployment
-
-No frameworks or external UI libraries required
+- Fantasy-inspired design with an atmospheric night sky
+- Animated starfield with continuous movement
+- Glowing moon with custom CSS details and lighting effects
+- Floating magical particles with animated movement
+- Custom CSS castle silhouette
+- Animated fog with smooth horizontal movement
+- Gradient-based 404 typography with glowing animation
+- Interactive cursor with animated particle trails
+- Portal button with hover transitions and glowing effects
+- Cinematic atmosphere with layered visual effects
+- Responsive layout for desktop and mobile screens
+- Custom HTML and CSS visual elements
+- JavaScript-powered interactions and navigation
+- Ready for GitHub Pages deployment
+- No frameworks or external UI libraries required
 
 ## 🛠️ Built With
 
@@ -101,7 +87,5 @@ Part of the StarvixHub front-end creative project collection.
 
 
 © 2026 Sina Rezaei. All rights reserved.
-
-
 
 
