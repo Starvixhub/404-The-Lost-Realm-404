@@ -10,21 +10,35 @@ A fantasy-themed 404 error page featuring an immersive lost-realm atmosphere, an
 
 ## ✨ Features
 
-- 🌙 Fantasy-inspired design with an atmospheric night sky
-- ⭐ Animated starfield with continuous movement
-- 🌕 Glowing moon with custom CSS details and lighting effects
-- ✨ Floating magical particles with animated movement
-- 🏰 Custom CSS castle silhouette
-- 🌫️ Animated fog with smooth horizontal movement
-- 🔮 Gradient-based 404 typography with glowing animation
-- 🖱️ Interactive cursor with animated magical particle trails
-- ✨ Portal button with hover transitions and glowing effects
-- 🌌 Cinematic fantasy atmosphere with layered visual effects
-- 📱 Responsive layout for desktop and mobile screens
-- 🎨 Custom HTML and CSS visual elements
-- ⚙️ JavaScript-powered interactions and navigation
-- 🚀 Ready for GitHub Pages deployment
-- 💻 No frameworks or external UI libraries required
+Fantasy-inspired design with an atmospheric night sky
+
+Animated starfield with continuous movement
+
+Glowing moon with custom CSS details and lighting effects
+
+Floating magical particles with animated movement
+
+Custom CSS castle silhouette
+
+Animated fog with smooth horizontal movement
+
+Gradient-based 404 typography with glowing animation
+
+Interactive cursor with animated particle trails
+
+Portal button with hover transitions and glowing effects
+
+Cinematic atmosphere with layered visual effects
+
+Responsive layout for desktop and mobile screens
+
+Custom HTML and CSS visual elements
+
+JavaScript-powered interactions and navigation
+
+Ready for GitHub Pages deployment
+
+No frameworks or external UI libraries required
 
 ## 🛠️ Built With
 
@@ -74,7 +88,7 @@ Open `index.html` in your browser, or deploy the repository using GitHub Pages.
 
 This project is licensed under the MIT License. See the `LICENSE` file for details.
 
-## 👤 Author
+## Author
 
 **StarvixHub**
 
