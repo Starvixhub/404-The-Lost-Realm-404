@@ -32,11 +32,6 @@ A fantasy-themed 404 error page featuring an immersive lost-realm atmosphere, an
 - **CSS3** — Layout, gradients, animations, lighting, and visual effects
 - **JavaScript** — Cursor particles, button interactions, and navigation
 
-## 🌐 Live Demo
-
-- [🌐 GitHub Pages](https://starvixhub.github.io/404-The-Lost-Realm-404/)
-- [🎨 CodePen](https://codepen.io/editor/sinarezaei/pen/01a0df98-d273-7a1b-a0db-2e73d66132a2)
-
 ## 📸 Preview
 
 <!-- Add project screenshot here -->
@@ -69,6 +64,11 @@ git clone https://github.com/Starvixhub/404-The-Lost-Realm-404.git
 ```
 
 Open `index.html` in your browser, or deploy the repository using GitHub Pages.
+
+## 🌐 Live Demo
+
+- [🌐 GitHub Pages](https://starvixhub.github.io/404-The-Lost-Realm-404/)
+- [🎨 CodePen](https://codepen.io/editor/sinarezaei/pen/01a0df98-d273-7a1b-a0db-2e73d66132a2)
 
 ## 📄 License
 
