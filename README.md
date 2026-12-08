@@ -32,10 +32,6 @@ A fantasy-themed 404 error page featuring an immersive lost-realm atmosphere, an
 - **CSS3** — Layout, gradients, animations, lighting, and visual effects
 - **JavaScript** — Cursor particles, button interactions, and navigation
 
-## 📸 Preview
-
-<!-- Add project screenshot here -->
-
 ## 📁 Project Structure
 
 ```text
@@ -72,7 +68,7 @@ Open `index.html` in your browser, or deploy the repository using GitHub Pages.
 
 ## 📄 License
 
-This project is licensed under the MIT License. See the `LICENSE` file for details.
+This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for details.
 
 ## Author
 
